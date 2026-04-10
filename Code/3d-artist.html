@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ema Osorio - Artista 3D</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+</head>
+<body class="page" data-page="threeD">
+    <header>
+        <img src="Media/02.png" alt="Ema Osorio Logo" id="logo" onclick="window.location.href='main.html'">
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="page-intro">
+                <h1>Artista 3D</h1>
+                <p>Bienvenido a mi sección de artista 3D. Aquí encontrarás información sobre mis proyectos y trabajos en modelado 3D, animación y más.</p>
+            </div>
+        </section>
+
+        <section class="section-animation-header">
+            <div class="animation-placeholder">Aquí irá la animación principal de la sección 3D.</div>
+            <div class="section-action">
+                <a href="#projects-section" class="section-action-button">Ver plantilla de proyectos 3D</a>
+            </div>
+        </section>
+
+        <section id="projects-section" class="projects-section">
+            <div class="section-header">
+                <h2>Proyectos 3D</h2>
+                <p>Plantilla dinámica para mostrar tus proyectos de artista 3D con información y media desde <code>Media/</code>.</p>
+            </div>
+
+            <div class="projects-grid" id="projects-grid"></div>
+        </section>
+    </main>
+
+    <!-- Modal para proyecto completo -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <!-- Contenido generado dinámicamente -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

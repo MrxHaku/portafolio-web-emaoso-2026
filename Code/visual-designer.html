@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emaoso - Diseñador Visual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page" data-page="visualDesign">
+    <header>
+        <img src="Media/02.png" alt="Emaoso Logo" id="logo" onclick="window.location.href='main.html'">
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="page-intro">
+                <h1>Diseñador Visual</h1>
+                <p>Bienvenido a mi sección de diseñador visual. Aquí encontrarás información sobre mis proyectos en diseño gráfico, branding y más.</p>
+            </div>
+        </section>
+
+        <section class="section-animation-header">
+            <div class="animation-placeholder">Aquí irá la animación principal de la sección de Diseño Visual.</div>
+            <div class="section-action">
+                <a href="#projects-section" class="section-action-button">Ver plantilla de proyectos de diseño</a>
+            </div>
+        </section>
+
+        <section id="projects-section" class="projects-section">
+            <div class="section-header">
+                <h2>Proyectos de Diseño Visual</h2>
+                <p>Plantilla dinámica para mostrar tus proyectos de diseño visual con información y media desde <code>Media/</code>.</p>
+            </div>
+
+            <div class="projects-grid" id="projects-grid"></div>
+        </section>
+    </main>
+
+    <!-- Modal para proyecto completo -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <!-- Contenido generado dinámicamente -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

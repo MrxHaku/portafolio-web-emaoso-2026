@@ -1,0 +1,97 @@
+{
+  "threeD": {
+    "title": "Proyectos 3D",
+    "sectionDescription": "Plantilla dinámica para los proyectos de artista 3D. Reemplaza las rutas de media con tus archivos dentro de Media/.",
+    "projects": [
+      {
+        "title": "Escena arquitectónica",
+        "category": "Visualización 3D",
+        "description": "Proyecto de modelado 3D y render que muestra una composición arquitectónica con luz ambiental y texturas realistas.",
+        "role": "Modelado, texturizado y renderización",
+        "tools": "Blender, Substance Painter, Photoshop",
+        "year": "2025",
+        "mainMedia": "Media/proyecto-3d-arquitectura/cover.jpg",
+        "gallery": [
+          "Media/proyecto-3d-arquitectura/thumb1.jpg",
+          "Media/proyecto-3d-arquitectura/thumb2.jpg",
+          "Media/proyecto-3d-arquitectura/thumb3.jpg"
+        ],
+        "link": "#",
+        "tags": ["arquitectura", "render", "blender", "visualización"]
+      },
+      {
+        "title": "Personaje animado",
+        "category": "Modelado y animación",
+        "description": "Diseño de personaje 3D con texturas detalladas y animación de presentación para un reel de portafolio.",
+        "role": "Escultura, rigging y animación",
+        "tools": "ZBrush, Blender, After Effects",
+        "year": "2025",
+        "mainMedia": "Media/proyecto-3d-personaje/cover.jpg",
+        "gallery": [
+          "Media/proyecto-3d-personaje/thumb1.jpg",
+          "Media/proyecto-3d-personaje/thumb2.jpg",
+          "Media/proyecto-3d-personaje/thumb3.jpg"
+        ],
+        "link": "#",
+        "tags": ["personaje", "animación", "zbrush", "blender"]
+      },
+      {
+        "title": "Coleccion de Dioramas",
+        "category": "Dioramas 3D",
+        "description": "Colección de dioramas 3D que recrean ambientes detallados y narrativos, desde habitaciones hasta cocinas, utilizando técnicas de modelado y composición visual.",
+        "role": "Modelado, composición y renderización",
+        "tools": "Blender, Substance Painter",
+        "year": "2021-2022",
+        "mainMedia": "Media/Proyectos/3d-projects/dioramas/Habitacion Principito.jpg",
+        "gallery": [
+          "Media/Proyectos/3d-projects/dioramas/IMG_20211025_132219_291.jpg",
+          "Media/Proyectos/3d-projects/dioramas/IMG_20211109_162757_287.jpg",
+          "Media/Proyectos/3d-projects/dioramas/IMG_20220104_183057_168.jpg",
+          "Media/Proyectos/3d-projects/dioramas/habitacionTutorial.png",
+          "Media/Proyectos/3d-projects/dioramas/renderCocina.png",
+          "Media/Proyectos/3d-projects/dioramas/sdf.png"
+        ],
+        "link": "#",
+        "tags": ["diorama", "ambiente", "narrativo", "blender", "composición"]
+      }
+    ]
+  },
+  "visualDesign": {
+    "title": "Proyectos de Diseño Visual",
+    "sectionDescription": "Plantilla dinámica para los proyectos de diseño visual. Reemplaza las rutas de media con tus archivos dentro de Media/.",
+    "projects": [
+      {
+        "title": "Identidad de marca",
+        "category": "Branding",
+        "description": "Proyecto de identidad visual completo, con exploración tipográfica, paleta de color y aplicaciones de marca.",
+        "role": "Dirección de arte y diseño gráfico",
+        "tools": "Illustrator, Photoshop, InDesign",
+        "year": "2025",
+        "mainMedia": "Media/proyecto-diseno-branding/cover.jpg",
+        "gallery": [
+          "Media/proyecto-diseno-branding/thumb1.jpg",
+          "Media/proyecto-diseno-branding/thumb2.jpg",
+          "Media/proyecto-diseno-branding/thumb3.jpg"
+        ],
+        "link": "#",
+        "tags": ["branding", "identidad", "tipografía", "illustrator", "photoshop"]
+      },
+      {
+        "title": "Composición editorial",
+        "category": "Diseño editorial",
+        "description": "Serie de composiciones visuales para formato editorial, con jerarquía tipográfica y montaje fotográfico.",
+        "role": "Diseño visual y maquetación",
+        "tools": "InDesign, Photoshop",
+        "year": "2024",
+        "mainMedia": "Media/proyecto-diseno-editorial/cover.jpg",
+        "gallery": [
+          "Media/proyecto-diseno-editorial/thumb1.jpg",
+          "Media/proyecto-diseno-editorial/thumb2.jpg",
+          "Media/proyecto-diseno-editorial/thumb3.jpg"
+        ],
+        "link": "#",
+        "tags": ["editorial", "composición", "tipografía", "indesign", "photoshop"]
+      }
+    ]
+  }
+}
