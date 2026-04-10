@@ -580,26 +580,6 @@ body, html {
     }
 }
 
-.project-card {
-    cursor: pointer;
-    transition: width 0.3s, height 0.3s, transform 0.1s;
-    transform-style: preserve-3d;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.5); /* Sombra para profundidad */
-}
-
-/* Efecto de profundidad al pasar el mouse */
-.project-card:hover {
-    transform: translateZ(50px) scale(1.05);
-    border: 2px solid #8bff9c;
-}
-
-/* Cuando se le da clic (Se infla) */
-.project-card:active {
-    transform: scale(1.2);
-    z-index: 100;
-}
-
-
 /* Móvil */
 @media (max-width: 768px) {
     .split-portfolio { 
@@ -767,4 +747,3 @@ body, html {
 @media (max-width: 768px) {
     .split-portfolio { flex-direction: column; }
 }
-
